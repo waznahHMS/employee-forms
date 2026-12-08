@@ -267,6 +267,21 @@
                 <span class="arrow">→</span>
             </a>
 
+            <!-- Attendance Form -->
+            <a href="https://tally.so/r/WJ5yWJ" target="_blank" class="form-card" id="attendanceLink">
+                <div class="form-card-left">
+                    <div class="form-icon">
+                        <i class="ti ti-clock-check"></i>
+                        <span class="fallback">⏰</span>
+                    </div>
+                    <div class="form-info">
+                        <div class="form-title">Attendance</div>
+                        <div class="form-desc">Time In &bull; Time Out &bull; Daily Log</div>
+                    </div>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+
             <!-- Monthly Contribution Form -->
             <a href="https://tally.so/r/rjpP4p" target="_blank" class="form-card" id="contributionLink">
                 <div class="form-card-left">
@@ -309,10 +324,14 @@
 
     <script>
         /**
-         * Click tracking for all three forms
+         * Click tracking for all four forms
          */
         document.getElementById('leaveLink').addEventListener('click', function(e) {
             console.log('[MindBridge] Leave Form clicked at ' + new Date().toLocaleString());
+        });
+
+        document.getElementById('attendanceLink').addEventListener('click', function(e) {
+            console.log('[MindBridge] Attendance Form clicked at ' + new Date().toLocaleString());
         });
 
         document.getElementById('contributionLink').addEventListener('click', function(e) {
